@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Law</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base target="_top">
+  <link rel="shortcut icon" href="https://lh5.googleusercontent.com/d/11qwOs7mMGmR1pP1hSKB7rEWiZ7lRKOrx">
+</head>
+
+<body>
+  <iframe id="appFrame"
+    style="position: absolute;top: 0;left: 0;width: 100%;height: 100%;border: 0;"
+    allow="camera *; geolocation *; microphone *; clipboard-write;"
+    src=""></iframe>
+<script>
+    var gasUrl = "https://script.google.com/macros/s/AKfycbxQ7aL2875J3fykl80n3m54x5C7IEZrNJ0o995UvUiTQJ4CYnuZXHtAZmLpegCqU4L_/exec";
+    
+    // ดึงพารามิเตอร์ทั้งหมดต่อท้ายลิงก์ (เช่น ?fire=1&area=RMK) ส่งต่อไปยัง iframe ของ Apps Script ทันที
+    var queryParams = window.location.search || '';
+    document.getElementById("appFrame").src = gasUrl + queryParams;
+  </script>
+</body>
+</html>
